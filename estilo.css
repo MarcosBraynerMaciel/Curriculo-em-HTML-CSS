@@ -1,0 +1,155 @@
+/* --- ESTILOS BÁSICOS GERAIS --- */
+
+/* Início do bloco de estilos para o elemento <body> */
+body {
+    font-family: Arial, sans-serif; /* Define a fonte principal */
+    line-height: 1.6; /* Define o espaçamento entre linhas do texto */
+    margin: 0; /* Remove a margem padrão do navegador */
+    padding: 20px; /* Adiciona preenchimento em volta do conteúdo principal */
+    /* MUDANÇA 1: Fundo preto e cor de texto clara */
+    background-color: #1a1a1a; /* Define um cinza bem escuro para o fundo (Tema Escuro) */
+    color: #f0f0f0; /* Define a cor do texto padrão (branco suave) */
+}
+
+/* Início do bloco de estilos para as principais caixas de conteúdo */
+.perfil, .info-pessoal, .redes-sociais, .section {
+    max-width: 800px; /* Limita a largura máxima do currículo */
+    margin-left: auto; /* Centraliza a caixa horizontalmente (junto com a linha abaixo) */
+    margin-right: auto; /* Centraliza a caixa horizontalmente */
+    padding: 20px; /* Adiciona preenchimento interno às caixas */
+    /* MUDANÇA 2: Fundo das seções preto */
+    background-color: #000000; /* Define o fundo das seções como preto */
+    margin-bottom: 20px; /* Adiciona espaço abaixo de cada seção */
+    border-radius: 5px; /* Define cantos levemente arredondados */
+    /* Sombra mais clara para contraste no fundo escuro */
+    box-shadow: 0 2px 4px rgba(255, 255, 255, 0.1); /* Sombra branca e suave */
+}
+
+/* Início do bloco de estilos para todos os links <a> (como o e-mail) */
+a {
+    color: #00bcd4; /* Cor de destaque (Ciano) para os links */
+    text-decoration: none; /* Remove o sublinhado padrão dos links */
+}
+a:hover {
+    text-decoration: underline; /* Adiciona o sublinhado ao passar o mouse */
+}
+
+/* --- SEÇÃO PERFIL (Cabeçalho) --- */
+
+/* Início do bloco de estilos para a seção do perfil */
+.perfil {
+    text-align: center; /* Centraliza a foto e o nome */
+    padding-top: 20px; /* Espaço acima da seção */
+}
+
+/* Início do bloco de estilos para a imagem de perfil */
+.perfil img {
+    width: 150px; /* Largura fixa da foto */
+    height: 180px; /* Altura fixa da foto (formato retangular) */
+    border-radius: 5px; /* Cantos levemente arredondados (para manter o formato quadrado/retangular) */
+    /* MUDANÇA 3: object-fit: cover mantém a proporção e preenche o elemento */
+    object-fit: cover; /* Garante que a imagem preencha a área 150x180 sem distorcer, cortando as bordas se necessário */
+    margin-bottom: 10px; /* Espaço abaixo da foto */
+    /* MUDANÇA 4: Borda com cor de destaque */
+    border: 3px solid #00bcd4; /* Borda de 3px com a cor Ciano */
+}
+
+/* Início do bloco de estilos para o nome (H1) */
+.perfil h1 {
+    /* MUDANÇA 5: Cor de destaque para o nome */
+    color: #00bcd4; /* Cor Ciano para o nome */
+    margin-top: 1px;
+    margin-bottom: 20px;
+}
+
+/* --- SEÇÃO INFORMAÇÕES PESSOAIS (usamos a lista UL) --- */
+
+/* Início do bloco de estilos para o título H2 das informações pessoais */
+.info-pessoal h2 {
+    /* MUDANÇA 6: Cor de borda clara */
+    border-bottom: 2px solid #333; /* Borda inferior sutil */
+    padding-bottom: 5px; /* Espaço entre o texto e a borda inferior */
+    margin-bottom: 15px;
+    /* MUDANÇA 7: Cor do título clara */
+    color: #f0f0f0; /* Cor do título clara */
+}
+
+/* Início do bloco de estilos para a lista não ordenada (<ul>) */
+.info-pessoal ul {
+    list-style: none; /* Remove os marcadores de lista padrão */
+    padding: 0; /* Remove o preenchimento interno padrão da lista */
+    margin: 0; /* Remove a margem padrão da lista */
+}
+
+/* Início do bloco de estilos para cada item da lista (<li>) */
+.info-pessoal ul li {
+    margin-bottom: 8px; /* Espaço entre cada item de contato */
+}
+
+
+/* --- SEÇÃO REDES SOCIAIS (Centralização e Estilo de Links) --- */
+
+/* Início do bloco de estilos para a caixa de redes sociais */
+.redes-sociais {
+    text-align: center; /* Centraliza os ícones */
+    margin-top: 40px; 
+    margin-bottom: 40px;
+    box-shadow: none; /* Remove a sombra desta seção */
+    background-color: transparent; /* Fundo transparente (combina com o tema escuro) */
+}
+
+/* Início do bloco de estilos para os links de ícones (<a>) */
+.redes-sociais a {
+    /* MUDANÇA 8: Cor dos ícones em destaque */
+    color: #00bcd4; /* Cor Ciano para os ícones */
+    margin: 0 15px; /* Espaçamento horizontal entre os ícones */
+    text-decoration: none;
+    transition: color 0.3s; /* Adiciona uma transição suave na mudança de cor */
+}
+
+/* Estilo aplicado quando o mouse passa sobre os links */
+.redes-sociais a:hover {
+    color: #f0f0f0; /* Ícones ficam brancos ao passar o mouse */
+}
+
+
+/* --- SEÇÕES GERAIS (Qualificações, Formação, Experiência) --- */
+
+/* Início do bloco de estilos para os títulos H2 de todas as seções (funciona como o 'botão' da sanfona) */
+.section h2 {
+    /* MUDANÇA 9: Cor dos títulos e borda em destaque */
+    color: #00bcd4; /* Cor Ciano para os títulos de seção */
+    border-bottom: 2px solid #00bcd4; /* Borda inferior com a cor de destaque */
+    padding-bottom: 5px;
+    margin-bottom: 20px;
+}
+
+/* Estilo para as listas não ordenadas dentro das seções */
+.section ul {
+    list-style: disc; /* Marcadores de disco padrão (bolinhas) */
+    padding-left: 20px; /* Espaçamento à esquerda para os marcadores */
+}
+
+/* Estilo para cada item das listas de seção */
+.section ul li {
+    margin-bottom: 10px;
+}
+
+/* --- ESTILOS PARA O EFEITO SANFONA (ACCORDION) --- */
+
+/* Adiciona o cursor de 'mão' para indicar que o título é clicável */
+.titulo-clicavel {
+    cursor: pointer;
+}
+
+/* Esconde o conteúdo por padrão (estado inicial da sanfona) */
+.conteudo {
+    display: none; /* O elemento está totalmente invisível */
+    overflow: hidden; 
+    padding-top: 10px; 
+}
+
+/* A classe que o JavaScript adiciona para MOSTRAR o conteúdo */
+.conteudo.ativo {
+    display: block; /* O conteúdo se torna visível */
+}
